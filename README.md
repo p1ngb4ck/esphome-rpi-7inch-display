@@ -75,7 +75,7 @@ Use your board's pins (the I2C bus of the display connector). Full example:
 
 ## Raspberry Pi 7" Touch Display v1 on ESP32-P4: DSI display (800x480, TC358762 bridge) and touch
 
-Base: ESPHome `dev` at `a5a75738ad`. The changes this display needs are branches of the owner repo
+Base: ESPHome `dev` at `994a87176f`. The changes this display needs are branches of the owner repo
 [esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display); this repository's `main` carries the same
 state of `mipi`, `mipi_dsi` and `ft5x06`. The display powers up through its ATTINY88 (I2C 0x45) from the
 model's init sequence, once the DSI lanes are up: no `on_boot` lambda, the picture comes up after a power cycle, a
