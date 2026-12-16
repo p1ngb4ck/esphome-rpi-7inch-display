@@ -1,3 +1,0 @@
-packages:
-  rp2_ble_tracker: !include common.yaml
-  automations: !include common-automations.yaml

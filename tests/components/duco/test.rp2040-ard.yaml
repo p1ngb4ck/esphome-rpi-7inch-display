@@ -1,3 +1,0 @@
-packages:
-  uart_57600: !include ../../test_build_components/common/uart_57600/rp2040-ard.yaml
-  duco: !include common.yaml

@@ -1,1 +1,0 @@
-DOMAIN = "sts3x"

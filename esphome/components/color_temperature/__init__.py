@@ -1,1 +1,0 @@
-DOMAIN = "color_temperature"

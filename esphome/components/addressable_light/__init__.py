@@ -1,1 +1,0 @@
-DOMAIN = "addressable_light"

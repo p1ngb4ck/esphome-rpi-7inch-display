@@ -1,1 +1,0 @@
-DOMAIN = "pvvx_mithermometer"

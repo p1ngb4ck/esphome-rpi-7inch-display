@@ -1,3 +1,0 @@
-substitutions:
-  name: rtcpr
-<<: !include rtc-common.yaml

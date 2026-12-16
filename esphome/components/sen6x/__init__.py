@@ -1,1 +1,0 @@
-DOMAIN = "sen6x"

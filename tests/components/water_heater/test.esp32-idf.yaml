@@ -1,2 +1,0 @@
-packages:
-  water_heater: !include common.yaml

@@ -1,1 +1,0 @@
-DOMAIN = "sht3xd"

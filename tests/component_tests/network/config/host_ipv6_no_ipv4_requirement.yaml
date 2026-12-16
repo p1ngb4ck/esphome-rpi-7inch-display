@@ -1,9 +1,0 @@
-esphome:
-  name: hosttest
-
-host:
-
-network:
-  enable_ipv6: true
-
-api:

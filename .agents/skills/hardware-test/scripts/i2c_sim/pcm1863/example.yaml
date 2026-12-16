@@ -1,3 +1,0 @@
-substitutions:
-  name: pcm622p
-<<: !include pcm-common.yaml

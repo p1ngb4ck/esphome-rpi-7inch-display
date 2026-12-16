@@ -1,2 +1,0 @@
-packages:
-  mdns: !include common-ethernet.yaml

@@ -1,1 +1,0 @@
-DOMAIN = "dht12"

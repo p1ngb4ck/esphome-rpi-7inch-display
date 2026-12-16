@@ -1,2 +1,0 @@
-CODEOWNERS = ["@oarcher"]
-DOMAIN = "watchdog"

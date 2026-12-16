@@ -1,1 +1,0 @@
-CODEOWNERS = ["@esphome/tests"]

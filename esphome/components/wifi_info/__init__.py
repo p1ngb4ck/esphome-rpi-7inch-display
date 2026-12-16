@@ -1,1 +1,0 @@
-DOMAIN = "wifi_info"

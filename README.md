@@ -2,9 +2,9 @@
 
 ## Purpose
 The Raspberry Pi 7" Touch Display v1 (800x480, TC358762 DSI bridge, ATTINY88 power / backlight, FT5x06 touch) on
-the ESP32-P4. The display model `RPI-7INCH-V1` lives in `mipi_dsi` of
-[esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display), the owner of `mipi_dsi`, `ft5x06` and `i2c`;
-this repository shows how to use it.
+the ESP32-P4. This repository provides the display: `mipi_dsi` with the model `RPI-7INCH-V1` and `video_mode`,
+`mipi` and `ft5x06` with the fixes this display needs; `display`, `i2c` and `touchscreen` come from
+[esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display).
 
 ## How it works
 `mipi_dsi` drives the panel through the TC358762 bridge with generic DSI commands; the model's init sequence also
@@ -20,8 +20,10 @@ Needs: [esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display),
 
 ```yaml
 external_components:
+  - source: github://p1ngb4ck/esphome-rpi-7inch-display@main
+    components: [mipi, mipi_dsi, ft5x06]
   - source: github://p1ngb4ck/esphome-mipi-display@main
-    components: [display, mipi, mipi_dsi, i2c, ft5x06, touchscreen]
+    components: [display, i2c, touchscreen]
   - source: github://p1ngb4ck/esphome-storage-drivers@main
     components: [esp_ldo]
 
@@ -57,16 +59,16 @@ Use your board's pins (the I2C bus of the display connector). Full example:
 | `address` (`ft5x06`) | the touch controller's I2C address | `0x38` |
 
 ## Catalog
-- Components: none of its own. The model `RPI-7INCH-V1` is `models/raspberrypi.py` in the
-  [mipi_dsi folder](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/main/esphome/components/mipi_dsi)
-  (this repo's main; owner of `mipi_dsi`, `ft5x06`, `i2c`, `display`, `touchscreen`:
-  [esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display)). No CONFIGURATION.md.
+- Components (folders on main): [mipi_dsi](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/main/components/mipi_dsi)
+  (the model `RPI-7INCH-V1` is `models/raspberrypi.py`),
+  [mipi](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/main/components/mipi),
+  [ft5x06](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/main/components/ft5x06). No CONFIGURATION.md.
 - Branches:
   - [`main`](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/main): the whole topic
   - [`pr/mipi-dsi-video-mode`](https://github.com/p1ngb4ck/esphome-rpi-7inch-display/tree/pr/mipi-dsi-video-mode)
   - 8 `dependabot/*` branches: not topic branches
-- Needed repos: [esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display) (display, mipi, mipi_dsi,
-  i2c, ft5x06, touchscreen), [esphome-storage-drivers](https://github.com/p1ngb4ck/esphome-storage-drivers) (esp_ldo)
+- Needed repos: [esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display) (display, i2c,
+  touchscreen), [esphome-storage-drivers](https://github.com/p1ngb4ck/esphome-storage-drivers) (esp_ldo)
 - All topics together: `github://p1ngb4ck/esphome@dev`
 
 ---
@@ -76,8 +78,8 @@ Use your board's pins (the I2C bus of the display connector). Full example:
 ## Raspberry Pi 7" Touch Display v1 on ESP32-P4: DSI display (800x480, TC358762 bridge) and touch
 
 Base: ESPHome `dev` at `994a87176f`. The changes this display needs are branches of the owner repo
-[esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display); this repository's `main` carries the same
-state of `mipi`, `mipi_dsi` and `ft5x06`. The display powers up through its ATTINY88 (I2C 0x45) from the
+[esphome-mipi-display](https://github.com/p1ngb4ck/esphome-mipi-display); this repository's `main` carries `mipi`,
+`mipi_dsi` and `ft5x06` with them in `components/`. The display powers up through its ATTINY88 (I2C 0x45) from the
 model's init sequence, once the DSI lanes are up: no `on_boot` lambda, the picture comes up after a power cycle, a
 reset and an OTA restart alike. Each change as its own pull request branch (of esphome-mipi-display):
 
@@ -113,8 +115,10 @@ reset and an OTA restart alike. Each change as its own pull request branch (of e
 
 ```yaml
 external_components:
+  - source: github://p1ngb4ck/esphome-rpi-7inch-display@main
+    components: [mipi, mipi_dsi, ft5x06]
   - source: github://p1ngb4ck/esphome-mipi-display@main
-    components: [display, mipi, mipi_dsi, i2c, ft5x06, touchscreen]
+    components: [display, i2c, touchscreen]
   - source: github://p1ngb4ck/esphome-storage-drivers@main
     components: [esp_ldo]
 
@@ -268,12 +272,12 @@ light:
 ## License
 
 ESPHome's files: [LICENSE](LICENSE). The additions of this branch (the changes to `mipi`, `mipi_dsi` and `ft5x06`,
-the model file `esphome/components/mipi_dsi/models/raspberrypi.py`, the example and this README):
+the model file `components/mipi_dsi/models/raspberrypi.py`, the example and this README):
 [LICENSE-MIT](LICENSE-MIT).
 
 ## Branch structure
 
-Each `pr/` branch holds one part of this topic on top of upstream and says in its `BRANCH.md` what it is based on.
+Every branch holds only this display's components in `components/` (for `external_components`); the ESPHome core and every other component come from the installed ESPHome or from the topic repos named above. Each `pr/` branch holds one part of this topic and says in its `BRANCH.md` what it is based on.
 `main` holds all of them.
 
 | Branch | Based on |

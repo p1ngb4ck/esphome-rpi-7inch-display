@@ -1,1 +1,0 @@
-DOMAIN = "havells_solar"

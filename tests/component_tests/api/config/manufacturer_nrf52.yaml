@@ -1,6 +1,0 @@
----
-esphome:
-  name: test
-
-nrf52:
-  board: adafruit_feather_nrf52840

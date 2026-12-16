@@ -1,6 +1,0 @@
-esphome:
-  name: test
-  suspend_loop: true
-
-rp2:
-  board: rpipicow

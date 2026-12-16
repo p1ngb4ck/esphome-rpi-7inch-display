@@ -1,7 +1,0 @@
-esphome:
-  name: platformtest
-
-esp32:
-  board: esp32dev
-  framework:
-    type: arduino

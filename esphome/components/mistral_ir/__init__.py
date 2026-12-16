@@ -1,1 +1,0 @@
-DOMAIN = "mistral_ir"

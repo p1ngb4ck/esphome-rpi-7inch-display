@@ -1,2 +1,0 @@
-packages:
-  filter_lifetime: !include lambda_only.yaml

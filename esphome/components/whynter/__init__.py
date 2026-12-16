@@ -1,2 +1,0 @@
-CODEOWNERS = ["@aeonsablaze"]
-DOMAIN = "whynter"

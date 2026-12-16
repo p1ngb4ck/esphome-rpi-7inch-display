@@ -1,3 +1,0 @@
-# The hub alone, without the binary sensors and selects that process_frame_() guards
-seeed_mr60fda2:
-  id: my_seeed_mr60fda2_minimal

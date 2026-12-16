@@ -1,3 +1,0 @@
-packages:
-  select: !include common.yaml
-  triggers: !include common-triggers.yaml
