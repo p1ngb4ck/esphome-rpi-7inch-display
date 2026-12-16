@@ -1,9 +1,0 @@
-audio_file:
-  - id: audio_file_test_audio
-    file:
-      type: local
-      path: $component_dir/test.wav
-
-media_source:
-  - platform: audio_file
-    id: audio_file_source

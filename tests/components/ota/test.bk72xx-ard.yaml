@@ -1,3 +1,0 @@
-packages:
-  wifi: !include wifi.yaml
-  ota: !include common.yaml

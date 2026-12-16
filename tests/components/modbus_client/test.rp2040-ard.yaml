@@ -1,3 +1,0 @@
-packages:
-  modbus: !include ../../test_build_components/common/modbus/rp2040-ard.yaml
-  modbus_client: !include common.yaml

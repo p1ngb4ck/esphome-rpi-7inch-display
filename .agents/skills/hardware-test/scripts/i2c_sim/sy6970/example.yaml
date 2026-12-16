@@ -1,3 +1,0 @@
-substitutions:
-  name: sypr
-<<: !include sy-common.yaml

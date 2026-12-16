@@ -1,2 +1,0 @@
-CODEOWNERS = ["@OttoWinter"]
-DOMAIN = "ledc"

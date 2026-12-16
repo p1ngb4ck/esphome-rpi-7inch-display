@@ -1,3 +1,0 @@
-text_sensor:
-  - platform: ble_scanner
-    name: BLE Test Scanner

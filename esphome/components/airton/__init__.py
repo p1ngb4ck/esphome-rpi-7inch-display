@@ -1,2 +1,0 @@
-CODEOWNERS = ["@Procsiab"]
-DOMAIN = "airton"

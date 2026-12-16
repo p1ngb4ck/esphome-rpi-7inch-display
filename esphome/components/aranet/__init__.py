@@ -1,2 +1,0 @@
-CODEOWNERS = ["@patrickod"]
-DOMAIN = "aranet"

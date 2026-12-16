@@ -1,2 +1,0 @@
-packages:
-  bk72xx_ble: !include common.yaml

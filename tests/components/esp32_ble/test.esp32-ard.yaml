@@ -1,2 +1,0 @@
-<<: !include common.yaml
-<<: !include common_use_psram.yaml

@@ -1,1 +1,0 @@
-DOMAIN = "lm75b"

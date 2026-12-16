@@ -1,3 +1,0 @@
-packages:
-  datetime: !include common.yaml
-  triggers: !include common-triggers.yaml

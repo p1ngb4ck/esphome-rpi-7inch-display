@@ -1,1 +1,0 @@
-DOMAIN = "sound_level"

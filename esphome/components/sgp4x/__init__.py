@@ -1,1 +1,0 @@
-DOMAIN = "sgp4x"

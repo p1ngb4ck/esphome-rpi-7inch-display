@@ -1,2 +1,0 @@
-CODEOWNERS = ["@AGalfra"]
-DOMAIN = "noblex"

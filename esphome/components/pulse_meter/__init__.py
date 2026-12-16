@@ -1,1 +1,0 @@
-DOMAIN = "pulse_meter"

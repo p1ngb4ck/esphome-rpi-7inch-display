@@ -1,2 +1,0 @@
-packages:
-  beken_spi_led_strip: !include common.yaml

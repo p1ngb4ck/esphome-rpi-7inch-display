@@ -1,9 +1,0 @@
-esphome:
-  name: test
-
-ln882x:
-  board: generic-ln882h
-
-remote_receiver:
-  - id: rcvr
-    pin: PA4

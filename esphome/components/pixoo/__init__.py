@@ -1,2 +1,0 @@
-CODEOWNERS = ["@jesserockz"]
-DOMAIN = "pixoo"

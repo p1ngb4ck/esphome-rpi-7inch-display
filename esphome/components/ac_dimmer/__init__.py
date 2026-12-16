@@ -1,1 +1,0 @@
-DOMAIN = "ac_dimmer"

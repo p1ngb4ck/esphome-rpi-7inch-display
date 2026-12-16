@@ -1,9 +1,0 @@
-esphome:
-  name: use-address-mac
-  name_add_mac_suffix: true
-
-host:
-
-api:
-
-logger:

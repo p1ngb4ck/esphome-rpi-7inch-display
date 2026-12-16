@@ -1,1 +1,0 @@
-DOMAIN = "sdm_meter"

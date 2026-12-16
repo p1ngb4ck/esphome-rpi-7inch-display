@@ -1,1 +1,0 @@
-DOMAIN = "ble_rssi"

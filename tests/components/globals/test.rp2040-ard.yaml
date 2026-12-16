@@ -1,2 +1,0 @@
-packages:
-  globals: !include common.yaml

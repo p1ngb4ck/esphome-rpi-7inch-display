@@ -1,1 +1,0 @@
-DOMAIN = "thermopro_ble"

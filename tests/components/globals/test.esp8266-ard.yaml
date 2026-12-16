@@ -1,3 +1,0 @@
-packages:
-  globals: !include common.yaml
-  storage: !include storage.yaml

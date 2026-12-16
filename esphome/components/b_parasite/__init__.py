@@ -1,1 +1,0 @@
-DOMAIN = "b_parasite"

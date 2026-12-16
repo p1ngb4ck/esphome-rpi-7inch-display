@@ -1,9 +1,0 @@
-sensor:
-  - platform: adc
-    id: integration_my_sensor
-    pin: VCC
-  - platform: integration
-    sensor: integration_my_sensor
-    name: Integration Sensor
-    time_unit: s
-    state_class: total_increasing

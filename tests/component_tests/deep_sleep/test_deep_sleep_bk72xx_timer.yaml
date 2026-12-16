@@ -1,9 +1,0 @@
-esphome:
-  name: test
-
-bk72xx:
-  board: cb2s
-
-deep_sleep:
-  id: deepsleep
-  sleep_duration: 1min

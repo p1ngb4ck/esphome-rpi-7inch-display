@@ -1,1 +1,0 @@
-DOMAIN = "ektf2232"

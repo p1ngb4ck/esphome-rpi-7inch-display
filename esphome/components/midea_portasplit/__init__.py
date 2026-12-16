@@ -1,1 +1,0 @@
-DOMAIN = "midea_portasplit"

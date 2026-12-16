@@ -1,2 +1,0 @@
-CODEOWNERS = ["@ianchi"]
-DOMAIN = "feedback"

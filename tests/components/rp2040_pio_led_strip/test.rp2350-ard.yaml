@@ -1,2 +1,0 @@
-packages:
-  rp2040_pio_led_strip: !include common.yaml
